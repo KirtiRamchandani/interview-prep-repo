@@ -1,8 +1,8 @@
 # LeetCode Company-Wise — Full Datasets
 
-Complete CSV exports from [snehasishroy/leetcode-companywise-interview-questions](https://github.com/snehasishroy/leetcode-companywise-interview-questions) (snapshot June 2026).
+Complete company-wise question lists with **ID, URL, Title, Difficulty, Acceptance %, Frequency %**.
 
-Each file contains: **ID, URL, Title, Difficulty, Acceptance %, Frequency %**
+Each file is sortable in Excel or Google Sheets — filter by frequency to find what interviewers ask most.
 
 ---
 
@@ -27,21 +27,19 @@ Each file contains: **ID, URL, Title, Difficulty, Acceptance %, Frequency %**
 
 ## Curated playbooks (Top 50 per company)
 
-Don't want to parse CSVs? Use the ranked playbooks:
+Prefer a ranked shortlist? Use the company playbooks:
 
-→ [companies/google.md](../companies/google.md) · [meta](../companies/meta.md) · [amazon](../companies/amazon.md) · [all companies](../companies/README.md)
+→ [Google](../companies/google.md) · [Meta](../companies/meta.md) · [Amazon](../companies/amazon.md) · [All companies](../companies/README.md)
 
 ---
 
-## How to read the CSVs
+## How to use
+
+1. **Upcoming interview?** Start with **30 Days** for your target company.
+2. **3 months out?** Use **6 Months** + [Master List](../coding/MASTER-LIST.md).
+3. **Sort by Frequency %** in a spreadsheet — highest = most asked.
 
 ```csv
 ID,URL,Title,Difficulty,Acceptance %,Frequency %
 1,https://leetcode.com/problems/two-sum,Two Sum,Easy,57.5%,100.0%
 ```
-
-- **Frequency %** = how often this problem appears in interviews for that company
-- **30 Days** = most recent (best for upcoming interviews)
-- **All Time** = complete historical dataset
-
-Open in Excel, Google Sheets, or VS Code to sort/filter.

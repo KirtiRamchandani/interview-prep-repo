@@ -157,11 +157,12 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| System Design Primer | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) |
-| ashishps1 System Design | [awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) |
-| Backend exercises | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) |
-| SQL guide | [database-sql.md](./database-sql.md) |
+| Topic | Guide |
+|-------|-------|
+| System design | [system-design/README.md](../system-design/README.md) |
+| Low level design | [low-level-design.md](./low-level-design.md) |
+| SQL & databases | [database-sql.md](./database-sql.md) |
+| DevOps / SRE | [devops-sre.md](./devops-sre.md) |
+| Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |

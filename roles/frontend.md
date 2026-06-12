@@ -178,7 +178,7 @@
 | 5 | [Deep clone](https://bigfrontend.dev/problem/implement-deep-clone) | BFE.dev |
 | 6 | [Event Emitter](https://bigfrontend.dev/problem/create-an-Event-Emitter) | BFE.dev |
 | 7 | [Curry](https://bigfrontend.dev/problem/implement-function-currying) | BFE.dev |
-| 8 | [TypeScript Pick](https://github.com/type-challenges/type-challenges) | type-challenges |
+| 8 | TypeScript Pick utility type | Generics, mapped types |
 | 9 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | LeetCode |
 | 10 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | LeetCode |
 
@@ -186,12 +186,11 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| GreatFrontEnd | [greatfrontend.com](https://www.greatfrontend.com/) |
-| Frontend Interview Handbook | [yangshun/front-end-interview-handbook](https://github.com/yangshun/front-end-interview-handbook) |
-| BigFrontEnd.dev | [bigfrontend.dev](https://bigfrontend.dev/) |
-| JavaScript.info | [javascript.info](https://javascript.info/) |
-| React docs | [react.dev](https://react.dev/) |
+| Topic | Guide |
+|-------|-------|
+| Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |
+| Full stack integration | [full-stack.md](./full-stack.md) |
+| System design lite | [system-design/README.md](../system-design/README.md) |
+| Behavioral | [behavioral/README.md](../behavioral/README.md) |

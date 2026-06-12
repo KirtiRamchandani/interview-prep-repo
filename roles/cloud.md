@@ -160,11 +160,11 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| AWS Well-Architected | [aws.amazon.com/architecture/well-architected](https://aws.amazon.com/architecture/well-architected/) |
-| DevOps/SRE guide | [devops-sre.md](./devops-sre.md) |
-| System Design | [system-design/](../system-design/README.md) |
-| AWS Skill Builder | [skillbuilder.aws](https://skillbuilder.aws/) |
+| Topic | Guide |
+|-------|-------|
+| DevOps / SRE | [devops-sre.md](./devops-sre.md) |
+| System design | [system-design/README.md](../system-design/README.md) |
+| Backend | [backend.md](./backend.md) |
+| Database / SQL | [database-sql.md](./database-sql.md) |

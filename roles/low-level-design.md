@@ -150,12 +150,11 @@ Low Level Design interviews test your ability to **design class structures, APIs
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Stars | Link |
-|----------|-------|------|
-| **ashishps1 LLD** | 24K+ | [awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) |
-| Head First Design Patterns | — | Book |
-| Refactoring Guru | — | [refactoring.guru/design-patterns](https://refactoring.guru/design-patterns) |
-| Grokking the LLD Interview | — | [Educative course](https://www.educative.io/courses/grokking-the-low-level-design-interview-using-ood-principles) |
-| System Design (HLD) | — | [system-design/](../system-design/README.md) |
+| Topic | Guide |
+|-------|-------|
+| System design (HLD) | [system-design/README.md](../system-design/README.md) |
+| Backend APIs & OOP | [backend.md](./backend.md) |
+| Coding practice | [Master List Phase 5](../coding/MASTER-LIST.md) |
+| Software engineering | [software-engineering.md](./software-engineering.md) |

@@ -174,11 +174,11 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| Android Developers | [developer.android.com](https://developer.android.com/) |
-| Kotlin docs | [kotlinlang.org](https://kotlinlang.org/) |
-| Android Interview Qs | [GitHub search: android interview](https://github.com/search?q=android+interview+questions) |
-| Coding prep | [Master List](../coding/MASTER-LIST.md) |
+| Topic | Guide |
+|-------|-------|
+| Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |
+| Low level design | [low-level-design.md](./low-level-design.md) |
+| System design | [system-design/README.md](../system-design/README.md) |
+| Behavioral | [behavioral/README.md](../behavioral/README.md) |

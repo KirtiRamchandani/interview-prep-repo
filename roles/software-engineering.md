@@ -139,11 +139,12 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |
-| LeetCode patterns | [ashishps1/awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources) |
-| Tech Interview Handbook | [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) |
-| Company playbooks | [companies/](../companies/README.md) |
+| Topic | Guide |
+|-------|-------|
+| Master problem list | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |
+| DSA patterns | [coding/patterns/README.md](../coding/patterns/README.md) |
+| Company playbooks | [companies/README.md](../companies/README.md) |
+| System design | [system-design/README.md](../system-design/README.md) |
+| Behavioral | [behavioral/README.md](../behavioral/README.md) |

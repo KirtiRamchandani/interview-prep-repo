@@ -161,11 +161,11 @@ These appear most frequently in new grad OAs:
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
+| Topic | Guide |
+|-------|-------|
 | Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |
-| LeetCode patterns | [ashishps1/awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources) |
-| Tech Interview Handbook | [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) |
+| DSA patterns | [coding/patterns/README.md](../coding/patterns/README.md) |
 | Roadmap | [ROADMAP.md](../ROADMAP.md) |
+| Behavioral | [behavioral/README.md](../behavioral/README.md) |

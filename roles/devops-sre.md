@@ -195,11 +195,11 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| **DevOps Exercises** | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) |
-| Google SRE Book | [sre.google/books](https://sre.google/books/) |
-| Kubernetes docs | [kubernetes.io/docs](https://kubernetes.io/docs/) |
-| Cloud guide | [cloud.md](./cloud.md) |
+| Topic | Guide |
+|-------|-------|
+| Cloud platforms | [cloud.md](./cloud.md) |
+| Backend systems | [backend.md](./backend.md) |
+| System design | [system-design/README.md](../system-design/README.md) |
+| Database / SQL | [database-sql.md](./database-sql.md) |

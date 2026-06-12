@@ -2,9 +2,9 @@
 
 > **This is the list.** Solve these in order. When you finish, you have covered every pattern, every difficulty tier, and every company that matters.
 >
-> Sources merged: Blind 75 · NeetCode 150 · FAANG recent questions · LeetCode company-wise frequency data (2025–2026)
+> Ranked by interview frequency across FAANG and top tech companies (2025–2026).
 
-[← Back to README](./README.md)
+[← Back to README](../README.md)
 
 ---
 

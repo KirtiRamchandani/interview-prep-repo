@@ -40,7 +40,7 @@
 
 | Phase | Duration | Focus | Resources |
 |-------|----------|-------|-----------|
-| Design depth | Weeks 1–4 | All 20 system designs + trade-offs | [System Design](./system-design/README.md) · [ashishps1 SD](./resources/ashishps1.md) |
+| Design depth | Weeks 1–4 | All 20 system designs + trade-offs | [System Design](./system-design/README.md) |
 | LLD mastery | Weeks 5–6 | Machine coding, SOLID, patterns | [LLD guide](./roles/low-level-design.md) |
 | Coding maintenance | Weeks 7–8 | ⭐ hard problems only | [Master List Phase 5–6](./coding/MASTER-LIST.md) |
 | Leadership | Week 9 | Behavioral + cross-team stories | [Behavioral](./behavioral/README.md) |
@@ -59,7 +59,7 @@
 | Full Stack | [full-stack.md](./roles/full-stack.md) | Frontend + Backend + 5 designs |
 | Android | [android.md](./roles/android.md) | Kotlin + system design lite |
 | iOS | [ios.md](./roles/ios.md) | Swift + system design lite |
-| ML/AI | [ml-ai.md](./roles/ml-ai.md) | [learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) |
+| ML/AI | [ml-ai.md](./roles/ml-ai.md) | ML theory + LLM sections in role guide |
 | Data Science | [data-science.md](./roles/data-science.md) | SQL + stats + case studies |
 | DevOps/SRE | [devops-sre.md](./roles/devops-sre.md) | Linux + K8s + troubleshooting |
 | Cloud | [cloud.md](./roles/cloud.md) | AWS/GCP certs + architecture |
@@ -83,5 +83,4 @@
 
 - [Master List (250+ problems)](./coding/MASTER-LIST.md)
 - [All roles](./roles/README.md)
-- [Curated resources (50+ repos)](./resources/README.md)
-- [Sources & attribution](./SOURCES.md)
+- [Study guides by topic](./resources/README.md)

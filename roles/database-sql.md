@@ -158,11 +158,11 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| SQLBolt | [sqlbolt.com](https://sqlbolt.com/) |
-| Use The Index, Luke | [use-the-index-luke.com](https://use-the-index-luke.com/) |
-| PostgreSQL docs | [postgresql.org/docs](https://www.postgresql.org/docs/) |
-| Data Science SQL | [data-science.md](./data-science.md) |
+| Topic | Guide |
+|-------|-------|
+| Data science | [data-science.md](./data-science.md) |
+| Backend systems | [backend.md](./backend.md) |
+| System design | [system-design/README.md](../system-design/README.md) |
+| Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |

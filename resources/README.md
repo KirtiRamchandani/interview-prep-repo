@@ -1,109 +1,83 @@
-# Curated Interview Resources Index
+# Study Guides — Deep Dives by Topic
 
-> Organized index of 50+ top GitHub repositories — not a link dump. Each entry includes what it covers and when to use it.
+> In-repo learning paths. Each section links to content **inside this repository** — no hunting across the internet.
 
 [← Back to README](../README.md)
 
 ---
 
-## Tier 1 — Must bookmark (10K+ stars)
+## Coding & DSA
 
-| Repository | ⭐ | Category | When to use |
-|------------|-----|----------|-------------|
-| [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | 38K+ | System Design | Primary SD prep — books, courses, case studies |
-| [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) | 24K+ | LLD | Machine coding, OOP, design patterns |
-| [ashishps1/awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources) | 16K+ | DSA / Coding | LeetCode patterns, study plans |
-| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 280K+ | System Design | Foundational SD concepts, scalability |
-| [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | 130K+ | General | Resume, behavioral, coding tips |
-| [ashishps1/awesome-behavioral-interviews](https://github.com/ashishps1/awesome-behavioral-interviews) | 8K+ | Behavioral | STAR method, company values |
-| [ashishps1/learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) | 5K+ | ML/AI | LLMs, RAG, agents, ML engineering |
+| Topic | Guide | Problems |
+|-------|-------|----------|
+| Master problem list | [MASTER-LIST.md](../coding/MASTER-LIST.md) | 250+ ranked problems |
+| Pattern breakdown | [patterns/README.md](../coding/patterns/README.md) | 15 patterns |
+| Contest practice | [codeforces/README.md](../coding/codeforces/README.md) | 30 problems |
+| Company-specific | [companies/README.md](../companies/README.md) | Top 50 per company |
+| Full LeetCode data | [leetcode-company-wise/](../leetcode-company-wise/README.md) | CSV datasets |
 
-→ [Deep dive on ashishps1 repos](./ashishps1.md)
+**Study order:** Patterns → Master List Phase 1 → Phase 2 → Company playbook for your target.
 
 ---
 
-## Tier 2 — Coding & company-specific (1K–10K stars)
+## System Design
 
-| Repository | Category | When to use |
-|------------|----------|-------------|
-| [ombharatiya/FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) | Company coding | Recent FAANG questions by company |
-| [snehasishroy/leetcode-companywise-interview-questions](https://github.com/snehasishroy/leetcode-companywise-interview-questions) | LeetCode data | Source for our [CSV datasets](../leetcode-company-wise/README.md) |
-| [DopplerHQ/awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) | Meta-list | Curated Q&A across all roles |
-| [ashishps1/awesome-engineering-articles](https://github.com/ashishps1/awesome-engineering-articles) | Engineering blogs | Deep dives from top company engineering blogs |
-| [ashishps1/awesome-coding-projects](https://github.com/ashishps1/awesome-coding-projects) | Portfolio | Project ideas by difficulty |
-| [NeetCode NeetCode 150](https://neetcode.io/practice) | DSA patterns | Video + problem list (external) |
-| [Blind 75](https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-100-LeetCode-Questions-to-Save-Time-OaM1orEU) | DSA core | Minimal high-frequency set |
+| Level | Content |
+|-------|---------|
+| Beginner | [System Design 1–10](../system-design/README.md) — URL shortener, rate limiter, feed |
+| Intermediate | Designs 11–15 — payments, video, chat |
+| Advanced | Designs 16–20 — message queues, job schedulers, API gateway |
+
+**Framework:** Requirements → Architecture → Data model → APIs → Scale (caching, sharding, replication).
 
 ---
 
-## Tier 3 — Role-specific resources
+## Low Level Design
 
-### Frontend
-| Repository | When to use |
-|------------|-------------|
-| [yangshun/front-end-interview-handbook](https://github.com/yangshun/front-end-interview-handbook) | JS, CSS, React interview Q&A |
-| [BigFrontEnd.dev](https://bigfrontend.dev/) | Frontend coding challenges |
-
-### Backend & DevOps
-| Repository | When to use |
-|------------|-------------|
-| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | DevOps/SRE Q&A with answers |
-| [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) | Visual system design explanations |
-
-### ML / Data Science
-| Repository | When to use |
-|------------|-------------|
-| [chiphuyen/ml-interviews-book](https://github.com/chiphuyen/ml-interviews-book) | ML interview Q&A book |
-| [eugeneyan/applied-ml](https://github.com/eugeneyan/applied-ml) | Applied ML in production |
-
-### Mobile
-| Repository | When to use |
-|------------|-------------|
-| [Android Developer Docs](https://developer.android.com/) | Official Android reference |
-| [Apple Developer Docs](https://developer.apple.com/) | Official iOS reference |
+| Topic | Guide |
+|-------|-------|
+| OOP & SOLID | [low-level-design.md](../roles/low-level-design.md) |
+| Design patterns | Same guide — Singleton, Factory, Observer, Strategy |
+| Machine coding | Parking lot, elevator, LRU, file system, splitwise |
 
 ---
 
-## Tier 4 — System design & architecture
+## Behavioral
 
-| Repository | When to use |
-|------------|-------------|
-| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | SD fundamentals |
-| [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | Curated SD books/courses |
-| [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) | Visual diagrams |
-| [Gaurav Sen YouTube](https://www.youtube.com/@gkcs) | Video walkthroughs |
-| [High Scalability Blog](http://highscalability.com/) | Real-world architecture posts |
+| Topic | Guide |
+|-------|-------|
+| STAR method | [behavioral/README.md](../behavioral/README.md) |
+| Amazon Leadership Principles | Behavioral guide — questions 19–30 |
+| Google / Meta / Netflix culture | Behavioral guide — company sections |
 
----
-
-## Tier 5 — Behavioral & career
-
-| Repository | When to use |
-|------------|-------------|
-| [ashishps1/awesome-behavioral-interviews](https://github.com/ashishps1/awesome-behavioral-interviews) | Primary behavioral resource |
-| [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | Resume + behavioral structure |
-| [Questions to ask interviewer](https://github.com/yangshun/tech-interview-handbook/blob/main/contents/questions-to-ask.md) | End-of-interview questions |
+**Prep:** Write 8 stories that each cover 3+ question types.
 
 ---
 
-## How this repo uses these sources
+## Role-specific paths
 
-| Our content | Primary sources merged |
-|-------------|----------------------|
-| [Master List](../coding/MASTER-LIST.md) | Blind 75, NeetCode 150, ashishps1 leetcode, FAANG questions |
-| [Company playbooks](../companies/README.md) | snehasishroy CSVs, ombharatiya FAANG |
-| [System Design](../system-design/README.md) | donnemartin, ByteByteGo, ashishps1 SD |
-| [Behavioral](../behavioral/README.md) | ashishps1 behavioral, yangshun TIH |
-| [Role guides](../roles/README.md) | DopplerHQ, role-specific repos |
-| [LeetCode CSVs](../leetcode-company-wise/README.md) | snehasishroy (full datasets) |
+| Role | Start here | Then |
+|------|------------|------|
+| Frontend | [frontend.md](../roles/frontend.md) | Master List + JS questions in role guide |
+| Backend | [backend.md](../roles/backend.md) | System design + API/SQL sections |
+| Full Stack | [full-stack.md](../roles/full-stack.md) | Frontend + backend guides combined |
+| Android | [android.md](../roles/android.md) | Kotlin + architecture questions |
+| iOS | [ios.md](../roles/ios.md) | Swift + UIKit/SwiftUI questions |
+| ML / AI | [ml-ai.md](../roles/ml-ai.md) | ML theory + LLM/RAG sections |
+| Data Science | [data-science.md](../roles/data-science.md) | Stats, SQL, case studies |
+| DevOps / SRE | [devops-sre.md](../roles/devops-sre.md) | Linux, K8s, CI/CD Q&A |
+| Cloud | [cloud.md](../roles/cloud.md) | AWS/GCP/Azure services |
+| Database | [database-sql.md](../roles/database-sql.md) | SQL, indexing, transactions |
+| Intern / New Grad | [intern-newgrad.md](../roles/intern-newgrad.md) | OA prep + fundamentals |
 
 ---
 
-## Contributing external resources
+## Experience-based paths
 
-Open a PR to add a resource. Criteria:
-- **High quality** — widely recommended, maintained
-- **Free or freemium** — accessible to students worldwide
-- **Interview-focused** — not general CS courses
+→ [ROADMAP.md](../ROADMAP.md) — 0–2 years, 2–5 years, 5+ years, career switchers.
 
-See [SOURCES.md](../SOURCES.md) for attribution.
+---
+
+## Contributing
+
+Found a missing high-frequency question? Open a PR. Keep lists curated and accurate.

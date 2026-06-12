@@ -1,7 +1,6 @@
 # System Design — 20 Must-Know Designs
 
-> For L4+ roles at FAANG. Study 1 per day for 3 weeks.  
-> Based on [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) and [ByteByteGo](https://github.com/ByteByteGoHq/system-design-101).
+> For L4+ roles at top tech companies. Study one design per day for 3 weeks.
 
 [← Back to README](../README.md)
 
@@ -9,26 +8,26 @@
 
 | # | System | Key concepts | Difficulty |
 |---|--------|--------------|------------|
-| 1 | [URL Shortener](https://bytebytego.com/courses/system-design-interview/design-a-url-shortener) | Hashing, base62, read/write ratio, cache | ⭐ |
-| 2 | [Rate Limiter](https://bytebytego.com/courses/system-design-interview/design-a-rate-limiter) | Token bucket, sliding window, Redis | ⭐ |
-| 3 | [Twitter / News Feed](https://bytebytego.com/courses/system-design-interview/design-twitter) | Fan-out on write vs read, timeline, cache | ⭐⭐ |
-| 4 | [Chat System (WhatsApp)](https://bytebytego.com/courses/system-design-interview/design-a-chat-system) | WebSockets, message queue, presence | ⭐⭐ |
-| 5 | [Web Crawler](https://bytebytego.com/courses/system-design-interview/design-a-web-crawler) | BFS, politeness, dedup, distributed | ⭐⭐ |
-| 6 | [Notification System](https://bytebytego.com/courses/system-design-interview/design-a-notification-system) | Push/pull, priority queue, templates | ⭐ |
-| 7 | [YouTube / Video Streaming](https://bytebytego.com/courses/system-design-interview/design-youtube) | CDN, transcoding, blob storage | ⭐⭐⭐ |
-| 8 | [Google Drive / Dropbox](https://bytebytego.com/courses/system-design-interview/design-google-drive) | Sync, conflict resolution, chunking | ⭐⭐ |
-| 9 | [Uber / Ride Sharing](https://bytebytego.com/courses/system-design-interview/design-uber) | Geohashing, matching, ETA, surge | ⭐⭐⭐ |
-| 10 | [Instagram / Photo Sharing](https://bytebytego.com/courses/system-design-interview/design-instagram) | Blob storage, CDN, feed generation | ⭐⭐ |
-| 11 | [Search Autocomplete](https://bytebytego.com/courses/system-design-interview/design-search-autocomplete-system) | Trie, ranking, cache | ⭐ |
-| 12 | [Distributed Cache](https://bytebytego.com/courses/system-design-interview/design-a-key-value-store) | Consistent hashing, replication, eviction | ⭐⭐ |
-| 13 | [Payment System (Stripe)](https://bytebytego.com/courses/system-design-interview/design-a-payment-system) | Idempotency, ledger, PCI compliance | ⭐⭐⭐ |
-| 14 | [Metrics / Monitoring](https://bytebytego.com/courses/system-design-interview/design-a-metrics-monitoring-system) | Time-series DB, aggregation, alerting | ⭐⭐ |
-| 15 | [Ticketmaster](https://bytebytego.com/courses/system-design-interview/design-ticketmaster) | Concurrency, locking, queue | ⭐⭐ |
-| 16 | [Distributed Message Queue](https://bytebytego.com/courses/system-design-interview/design-a-distributed-message-queue) | Kafka, partitions, consumer groups | ⭐⭐⭐ |
-| 17 | [Ad Click Aggregator](https://bytebytego.com/courses/system-design-interview/design-ad-click-event-aggregation-system) | Stream processing, MapReduce, lambda | ⭐⭐ |
-| 18 | [Hotel Reservation](https://bytebytego.com/courses/system-design-interview/design-a-hotel-reservation-system) | ACID, overbooking, availability | ⭐⭐ |
-| 19 | [API Gateway](https://bytebytego.com/courses/system-design-interview/design-an-api-gateway) | Routing, auth, rate limit, load balance | ⭐⭐ |
-| 20 | [Distributed Job Scheduler](https://bytebytego.com/courses/system-design-interview/design-a-distributed-job-scheduler) | Cron, leader election, retries | ⭐⭐⭐ |
+| 1 | URL Shortener | Hashing, base62, read/write ratio, cache | ⭐ |
+| 2 | Rate Limiter | Token bucket, sliding window, Redis | ⭐ |
+| 3 | Twitter / News Feed | Fan-out on write vs read, timeline, cache | ⭐⭐ |
+| 4 | Chat System (WhatsApp) | WebSockets, message queue, presence | ⭐⭐ |
+| 5 | Web Crawler | BFS, politeness, dedup, distributed workers | ⭐⭐ |
+| 6 | Notification System | Push/pull, priority queue, templates | ⭐ |
+| 7 | YouTube / Video Streaming | CDN, transcoding, blob storage | ⭐⭐⭐ |
+| 8 | Google Drive / Dropbox | Sync, conflict resolution, chunking | ⭐⭐ |
+| 9 | Uber / Ride Sharing | Geohashing, matching, ETA, surge pricing | ⭐⭐⭐ |
+| 10 | Instagram / Photo Sharing | Blob storage, CDN, feed generation | ⭐⭐ |
+| 11 | Search Autocomplete | Trie, ranking, cache | ⭐ |
+| 12 | Distributed Cache | Consistent hashing, replication, eviction | ⭐⭐ |
+| 13 | Payment System | Idempotency, ledger, PCI compliance | ⭐⭐⭐ |
+| 14 | Metrics / Monitoring | Time-series DB, aggregation, alerting | ⭐⭐ |
+| 15 | Ticketmaster | Concurrency, locking, queue | ⭐⭐ |
+| 16 | Distributed Message Queue | Kafka, partitions, consumer groups | ⭐⭐⭐ |
+| 17 | Ad Click Aggregator | Stream processing, MapReduce, lambda | ⭐⭐ |
+| 18 | Hotel Reservation | ACID, overbooking, availability | ⭐⭐ |
+| 19 | API Gateway | Routing, auth, rate limit, load balance | ⭐⭐ |
+| 20 | Distributed Job Scheduler | Cron, leader election, retries | ⭐⭐⭐ |
 
 ---
 
@@ -52,8 +51,9 @@
 | Twitter DAU (approx) | ~200M |
 | YouTube uploads/day | ~500 hours/min |
 
-## Free deep dives
+## Continue studying
 
-- [System Design Primer](https://github.com/donnemartin/system-design-primer)
-- [System Design 101](https://github.com/ByteByteGoHq/system-design-101)
-- [Gaurav Sen YouTube](https://www.youtube.com/@gkcs)
+- [Low Level Design](../roles/low-level-design.md) — machine coding complements HLD
+- [Backend guide](../roles/backend.md) — APIs, databases, caching depth
+- [Cloud guide](../roles/cloud.md) — AWS/GCP/Azure building blocks
+- [Company playbooks](../companies/README.md) — design rounds by company

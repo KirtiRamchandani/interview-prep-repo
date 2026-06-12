@@ -208,12 +208,11 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| SQL guide | [database-sql.md](./database-sql.md) |
-| ML guide | [ml-ai.md](./ml-ai.md) |
-| Strata Scratch | [stratascratch.com](https://www.stratascratch.com/) |
-| Mode SQL Tutorial | [mode.com/sql-tutorial](https://mode.com/sql-tutorial/) |
-| Practical Statistics | [openintro.org](https://www.openintro.org/) |
+| Topic | Guide |
+|-------|-------|
+| SQL & databases | [database-sql.md](./database-sql.md) |
+| ML / AI | [ml-ai.md](./ml-ai.md) |
+| Backend systems | [backend.md](./backend.md) |
+| Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |

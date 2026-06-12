@@ -104,11 +104,11 @@
 
 ---
 
-## Best resources
+## Continue studying
 
 | Resource | Link |
 |----------|------|
 | Frontend guide | [frontend.md](./frontend.md) |
 | Backend guide | [backend.md](./backend.md) |
 | System Design | [system-design/](../system-design/README.md) |
-| Full stack open source | [awesome-coding-projects](https://github.com/ashishps1/awesome-coding-projects) |
+| Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |

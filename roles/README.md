@@ -1,6 +1,6 @@
 # Role-Based Interview Guides
 
-> Pick the role you're interviewing for. Each guide includes topic breakdowns, question lists, and links to the best free resources.
+> Pick the role you're interviewing for. Each guide includes topic breakdowns, question lists, and links to the rest of this repository.
 
 [← Back to README](../README.md)
 
@@ -45,6 +45,6 @@ Every role benefits from these shared resources:
 | Round | Resource |
 |-------|----------|
 | Coding | [Master List](../coding/MASTER-LIST.md) · [Patterns](../coding/patterns/README.md) |
-| System Design | [System Design](../system-design/README.md) · [ashishps1 SD](../resources/ashishps1.md) |
-| Behavioral | [Behavioral](../behavioral/README.md) · [ashishps1 behavioral](../resources/ashishps1.md) |
+| System Design | [System Design](../system-design/README.md) |
+| Behavioral | [Behavioral](../behavioral/README.md) |
 | Company-specific | [LeetCode CSVs](../leetcode-company-wise/README.md) · [Playbooks](../companies/README.md) |

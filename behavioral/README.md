@@ -115,8 +115,9 @@ Every answer: **S**ituation → **T**ask → **A**ction → **R**esult (with met
 
 ---
 
-## Resources
+## Next steps
 
-- [Tech Interview Handbook — Behavioral](https://www.techinterviewhandbook.org/behavioral-interview/)
-- [Amazon LP guide](https://www.amazon.jobs/en/principles)
-- [ashishps1/awesome-behavioral-interviews](https://github.com/ashishps1/awesome-behavioral-interviews)
+- Practice each story out loud — 2 minutes per answer
+- Map stories to Amazon Leadership Principles (questions 19–30 above)
+- Review [company playbooks](../companies/README.md) for target-specific behavioral focus
+- Pair with [ROADMAP.md](../ROADMAP.md) Week 9 behavioral sprint

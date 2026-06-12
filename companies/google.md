@@ -1,7 +1,7 @@
 # Google — Top 50 Must-Solve
 
-> Highest-frequency problems from LeetCode company-wise data (last 30 days + all-time).  
-> [Full Google CSV data](../leetcode-company-wise/_raw/) · [← All companies](./README.md)
+> Top 50 highest-frequency problems asked in Google interviews.  
+> [Full Google dataset](../leetcode-company-wise/README.md) · [← All companies](./README.md)
 
 ---
 
@@ -76,5 +76,5 @@
 
 1. **Phone screen:** 1 medium in 45 min — expect arrays, strings, or trees
 2. **Onsite:** 4–5 rounds coding + 1 system design (L4+) + Googleyness
-3. **Read:** [alex/what-happens-when](https://github.com/alex/what-happens-when) for system breadth
+3. **Study:** networking and browser fundamentals in [system-design/README.md](../system-design/README.md)
 4. **After this list:** [Master List](../MASTER-LIST.md) problems marked ⭐

@@ -193,11 +193,11 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| Swift docs | [docs.swift.org](https://docs.swift.org/) |
-| Apple Developer | [developer.apple.com](https://developer.apple.com/) |
-| Hacking with Swift | [hackingwithswift.com](https://www.hackingwithswift.com/) |
-| iOS Interview Questions | [raywenderlich.com](https://www.kodeco.com/) |
+| Topic | Guide |
+|-------|-------|
+| Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |
+| Low level design | [low-level-design.md](./low-level-design.md) |
+| System design | [system-design/README.md](../system-design/README.md) |
+| Apple playbook | [companies/apple.md](../companies/apple.md) |

@@ -191,12 +191,11 @@
 
 ---
 
-## Best resources
+## Continue studying
 
-| Resource | Link |
-|----------|------|
-| **ashishps1 AI Engineering** | [learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) |
-| ML Interview | [chiphuyen/ml-interviews-book](https://github.com/chiphuyen/ml-interviews-book) |
-| Made With ML | [madewithml.com](https://madewithml.com/) |
-| Fast.ai | [course.fast.ai](https://course.fast.ai/) |
-| Papers With Code | [paperswithcode.com](https://paperswithcode.com/) |
+| Topic | Guide |
+|-------|-------|
+| Data science overlap | [data-science.md](./data-science.md) |
+| Backend systems | [backend.md](./backend.md) |
+| System design | [system-design/README.md](../system-design/README.md) |
+| Master List | [coding/MASTER-LIST.md](../coding/MASTER-LIST.md) |
